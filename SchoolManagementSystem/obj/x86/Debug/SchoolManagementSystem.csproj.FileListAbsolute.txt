@@ -1,0 +1,41 @@
+C:\Users\ASHLEY\AppData\Local\Temporary Projects\SchoolManagementSystem\bin\Debug\SchoolManagementSystem.exe
+C:\Users\ASHLEY\AppData\Local\Temporary Projects\SchoolManagementSystem\bin\Debug\SchoolManagementSystem.pdb
+C:\Users\ASHLEY\AppData\Local\Temporary Projects\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.DashBoard.resources
+C:\Users\ASHLEY\AppData\Local\Temporary Projects\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Form1.resources
+C:\Users\ASHLEY\AppData\Local\Temporary Projects\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Properties.Resources.resources
+C:\Users\ASHLEY\AppData\Local\Temporary Projects\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.csproj.GenerateResource.Cache
+C:\Users\ASHLEY\AppData\Local\Temporary Projects\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.exe
+C:\Users\ASHLEY\AppData\Local\Temporary Projects\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.pdb
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.exe
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.pdb
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\bin\Debug\SchoolManagementSystem.exe
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\bin\Debug\SchoolManagementSystem.pdb
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.DashBoard.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Form1.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Properties.Resources.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.csproj.GenerateResource.Cache
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.csprojResolveAssemblyReference.cache
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Student_Registration.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Student_Record.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Teacher_Registration.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Teacher_Record.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.RegistrationForm.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Update_Student_Login.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Reset_Password.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Second_Code.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Update_Teacher_Login.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Add_New_Faculty.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Add_New_Employee.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Employee_Detailed_Form.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Expenses_Details.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Add_New_Expenses.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Add_New_Class.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Class_Details.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Update_Class.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Faculty_and_Department.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.DepartmentDetails.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.FacultyDetails.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.FacultyGridView.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Update_Faculty.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.DepartmentGridView.resources
+C:\Users\ASHLEY\Desktop\Application With C#\2nd Semester\SchoolManagementSystem\SchoolManagementSystem\obj\x86\Debug\SchoolManagementSystem.Update_Department.resources
